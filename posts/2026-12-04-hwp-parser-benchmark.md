@@ -113,4 +113,6 @@ kordoc과 openhanji는 병합 셀을 HTML `rowspan`/`colspan`으로 그대로 �
 - HWP 25건은 농식품부·농진청 자료 비중이 높습니다. 보도자료는 짧고 표가 많은 문서라, 긴 보고서, 서식 필드, 수식, 그림은 아직 다루지 못했습니다.
 - 모든 파서를 기본 옵션으로 돌렸습니다. 옵션을 바꾸면 결과가 달라질 수 있습니다.
 
-설정이 잘못된 파서가 있으면 [이슈](https://github.com/RionHwang0/hwp-parser-bench/issues)나 PR로 알려 주세요. 확인되는 대로 다시 재고 이 글도 고치겠습니다. 발견한 줄바꿈 문제는 각 프로젝트에도 재현 예제와 함께 알릴 계획입니다.
+설정이 잘못된 파서가 있으면 [이슈](https://github.com/RionHwang0/hwp-parser-bench/issues)나 PR로 알려 주세요. 확인되는 대로 다시 재고 이 글도 고치겠습니다.
+
+**덧붙임 (12월 4일):** 발견한 문제를 고치는 PR을 각 프로젝트에 보냈습니다. 줄바꿈 문제는 [openhanji#6](https://github.com/sxa-lab/openhanji/pull/6)과 [airun-hwp#1](https://github.com/chaeya/airun-hwp/pull/1), 병합 셀 문제는 [airun-hwp#2](https://github.com/chaeya/airun-hwp/pull/2)입니다. 패치를 적용하면 같은 보도자료 25건에서 openhanji는 본문 99.8%·표 완전 일치 100%, airun-hwp는 둘 다 100%가 됩니다. hwpx2md는 공개 저장소가 없어 수정을 보내지 못했습니다. 위 표는 배포된 버전 기준입니다.
