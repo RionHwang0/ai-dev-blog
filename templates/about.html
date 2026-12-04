@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<article class="post">
+  <header class="post-header">
+    <h1>소개</h1>
+  </header>
+  <div class="prose">
+    <p>안녕하세요, Rion Hwang입니다. LLM 서비스와 RAG 검색 시스템을 만들고 운영하는 데이터 엔지니어입니다.</p>
+    <p>이 블로그에는 한국어 검색, RAG, LLM 에이전트를 만들면서 직접 측정하고 확인한 내용을 적습니다. 회사 업무와 무관한 개인 블로그이며, 글의 코드는 모두 공개 저장소에 있습니다.</p>
+    <h2>오픈소스</h2>
+    <ul>
+      <li><a href="https://github.com/RionHwang0/kohybrid">kohybrid</a> — PostgreSQL에서 한국어 형태소 BM25 검색과 pgvector 벡터 검색을 결합하는 Python 라이브러리 (<a href="https://pypi.org/project/kohybrid/">PyPI</a>)</li>
+    </ul>
+    <h2>연락</h2>
+    <ul>
+      <li>GitHub: <a href="{{ site.links.github }}">@RionHwang0</a></li>
+      <li>기존 블로그: <a href="{{ site.links.blog }}">selfdeveloper01.com</a></li>
+    </ul>
+  </div>
+</article>
+{% endblock %}
